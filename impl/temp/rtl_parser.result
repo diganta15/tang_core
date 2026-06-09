@@ -1,0 +1,80 @@
+[
+ {
+  "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 34,
+    "InstName" : "core0",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "VexRiscv",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "InstLine" : 1251,
+      "InstName" : "IBusCachedPlugin_cache",
+      "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "ModuleLine" : 5163,
+      "ModuleName" : "InstructionCache"
+     },
+     {
+      "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "InstLine" : 1293,
+      "InstName" : "dataCache_1",
+      "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "ModuleLine" : 4309,
+      "ModuleName" : "DataCache"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 72,
+    "InstName" : "core1",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "VexRiscv",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "InstLine" : 1251,
+      "InstName" : "IBusCachedPlugin_cache",
+      "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "ModuleLine" : 5163,
+      "ModuleName" : "InstructionCache"
+     },
+     {
+      "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "InstLine" : 1293,
+      "InstName" : "dataCache_1",
+      "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
+      "ModuleLine" : 4309,
+      "ModuleName" : "DataCache"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 113,
+    "InstName" : "arbiter",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_arbiter_4to1.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "wb_arbiter_4to1"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 168,
+    "InstName" : "main_memory",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_bram_32k.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "wb_bram_32k"
+   }
+  ]
+ }
+]

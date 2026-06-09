@@ -1,0 +1,19 @@
+-d C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\tang_core.vg
+-p GW5A-25B-MBGA121N-1
+-pn GW5A-LV25MG121NC1/I0
+-cst C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\tang_core.cst
+-cfg C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\pnr\device.cfg
+-gao_crc 1011101000100100
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-rtl_gao

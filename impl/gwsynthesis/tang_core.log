@@ -1,0 +1,99 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\top.sv'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\wb_arbiter_4to1.sv'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\wb_bram_32k.sv'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_expression.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_parameter.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_parameter.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\gw_jtag.v'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\gw_gao_top.v'
+Compiling module 'top'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\top.sv":1)
+Compiling module 'VexRiscv'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":7)
+Extracting RAM for identifier 'RegFilePlugin_regFile'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1070)
+Compiling module 'InstructionCache'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":5163)
+Extracting RAM for identifier 'banks_0'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":5267)
+Extracting RAM for identifier 'ways_0_tags'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":5268)
+Compiling module 'DataCache'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4309)
+Extracting RAM for identifier 'ways_0_tags'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4523)
+Extracting RAM for identifier 'ways_0_data_symbol0'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4524)
+Extracting RAM for identifier 'ways_0_data_symbol1'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4525)
+Extracting RAM for identifier 'ways_0_data_symbol2'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4526)
+Extracting RAM for identifier 'ways_0_data_symbol3'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4527)
+WARN  (EX3858) : System task 'display' is ignored for synthesis("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":5135)
+WARN  (EX1998) : Net 'IBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":498)
+WARN  (EX1998) : Net 'DBusCachedPlugin_mmuBus_rsp_bypassTranslation' does not have a driver("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":513)
+WARN  (EX2565) : Input 'io_cpu_fetch_isRemoved' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1292)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_SW' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_SR' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_SO' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_SI' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_PW' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_PR' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_PO' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_PI' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_FM[3]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_FM[2]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_FM[1]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+WARN  (EX2565) : Input 'io_cpu_writeBack_fence_FM[0]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":1358)
+Compiling module 'wb_arbiter_4to1'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\wb_arbiter_4to1.sv":1)
+Compiling module 'wb_bram_32k'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\wb_bram_32k.sv":1)
+Extracting RAM for identifier 'ram'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\wb_bram_32k.sv":15)
+WARN  (EX2565) : Input 'dBus_rsp_payload_last' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\top.sv":62)
+WARN  (EX2565) : Input 'dBus_rsp_payload_last' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\top.sv":100)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v":74)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Extracting RAM for identifier '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Compiling module 'GW_JTAG'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\gw_jtag.v":1)
+Compiling module 'gw_gao'("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\RTL_GAO\gw_gao_top.v":1)
+Trying to combine GAO to RTL design
+NOTE  (EX0101) : Current top module is "top"
+WARN  (EX0211) : The output port "io_cpu_writeBack_exclusiveOk" of module "DataCache" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4352)
+WARN  (EX0211) : The output port "io_cpu_writesPending" of module "DataCache" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\VexRiscv.v":4358)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\tang_core.vg" completed
+[100%] Generate report file "C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\gwsynthesis\tang_core_syn.rpt.html" completed
+GowinSynthesis finish

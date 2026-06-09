@@ -158,16 +158,16 @@ module top (
         end
     end
 
-    // ==========================================
-    // 7. Main Memory (BRAM)
+// ==========================================
+    // 7. Main Memory (32KB BRAM)
     // ==========================================
     logic bram_ack;
     logic [31:0] bram_dat_r;
 
-    wb_bram_64k main_memory (
+    // CHANGED THIS LINE:
+    wb_bram_32k main_memory (
         .clk     (clk),
         .rst     (rst),
-        // Only send the signal to BRAM if we are NOT talking to the LED
         .s_cyc_i (arb_cyc && !is_io), 
         .s_stb_i (arb_stb && !is_io),
         .s_we_i  (arb_we),

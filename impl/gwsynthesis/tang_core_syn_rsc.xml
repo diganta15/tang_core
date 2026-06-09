@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="2" Lut="85" T_Register="1887(2)" T_Alu="477(0)" T_Lut="4077(85)" T_Bsram="37(0)">
+ <SubModule name="core0" Register="628" Alu="166" Lut="1550" Bsram="2" T_Register="763(628)" T_Alu="232(166)" T_Lut="1712(1550)" T_Bsram="10(2)">
+  <SubModule name="IBusCachedPlugin_cache" Register="74" Alu="27" Lut="48" Bsram="3" T_Register="74(74)" T_Alu="27(27)" T_Lut="48(48)" T_Bsram="3(3)"/>
+  <SubModule name="dataCache_1" Register="61" Alu="39" Lut="114" Bsram="5" T_Register="61(61)" T_Alu="39(39)" T_Lut="114(114)" T_Bsram="5(5)"/>
+ </SubModule>
+ <SubModule name="core1" Register="626" Alu="166" Lut="1545" Bsram="2" T_Register="761(626)" T_Alu="232(166)" T_Lut="1705(1545)" T_Bsram="10(2)">
+  <SubModule name="IBusCachedPlugin_cache" Register="74" Alu="27" Lut="48" Bsram="3" T_Register="74(74)" T_Alu="27(27)" T_Lut="48(48)" T_Bsram="3(3)"/>
+  <SubModule name="dataCache_1" Register="61" Alu="39" Lut="112" Bsram="5" T_Register="61(61)" T_Alu="39(39)" T_Lut="112(112)" T_Bsram="5(5)"/>
+ </SubModule>
+ <SubModule name="arbiter" Register="3" Lut="105" T_Register="3(3)" T_Lut="105(105)"/>
+ <SubModule name="main_memory" Register="68" Lut="68" Bsram="16" T_Register="68(68)" T_Lut="68(68)" T_Bsram="16(16)"/>
+ <SubModule name="gw_gao_inst_0" Register="290" Alu="13" Lut="402" Bsram="1" T_Register="290(290)" T_Alu="13(13)" T_Lut="402(402)" T_Bsram="1(1)"/>
+</Module>
