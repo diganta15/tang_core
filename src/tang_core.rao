@@ -2,7 +2,7 @@
 <GAO_CONFIG>
     <Version>3.0</Version>
     <Mode>Standard</Mode>
-    <AoCore index="0" sample_clock="clk" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" implementation="0" trigger_pos="0" module_name="top" force_trigger_by_falling_edge="false" capture_init_data_enabled="false">
+    <AoCore index="0" sample_clock="clk" trig_type="0" storage_depth="2048" window_num="1" capture_amount="2048" implementation="0" trigger_pos="0" module_name="top" force_trigger_by_falling_edge="false" capture_init_data_enabled="false">
         <SignalList>
             <Bus capture_enable="true" name="m_cyc[3:0]">
                 <Signal>m_cyc[3]</Signal>
@@ -15,20 +15,234 @@
                 <Signal>arbiter/grant[1]</Signal>
                 <Signal>arbiter/grant[0]</Signal>
             </Bus>
+            <Bus capture_enable="true" name="arb_adr[31:0]">
+                <Signal>arb_adr[31]</Signal>
+                <Signal>arb_adr[30]</Signal>
+                <Signal>arb_adr[29]</Signal>
+                <Signal>arb_adr[28]</Signal>
+                <Signal>arb_adr[27]</Signal>
+                <Signal>arb_adr[26]</Signal>
+                <Signal>arb_adr[25]</Signal>
+                <Signal>arb_adr[24]</Signal>
+                <Signal>arb_adr[23]</Signal>
+                <Signal>arb_adr[22]</Signal>
+                <Signal>arb_adr[21]</Signal>
+                <Signal>arb_adr[20]</Signal>
+                <Signal>arb_adr[19]</Signal>
+                <Signal>arb_adr[18]</Signal>
+                <Signal>arb_adr[17]</Signal>
+                <Signal>arb_adr[16]</Signal>
+                <Signal>arb_adr[15]</Signal>
+                <Signal>arb_adr[14]</Signal>
+                <Signal>arb_adr[13]</Signal>
+                <Signal>arb_adr[12]</Signal>
+                <Signal>arb_adr[11]</Signal>
+                <Signal>arb_adr[10]</Signal>
+                <Signal>arb_adr[9]</Signal>
+                <Signal>arb_adr[8]</Signal>
+                <Signal>arb_adr[7]</Signal>
+                <Signal>arb_adr[6]</Signal>
+                <Signal>arb_adr[5]</Signal>
+                <Signal>arb_adr[4]</Signal>
+                <Signal>arb_adr[3]</Signal>
+                <Signal>arb_adr[2]</Signal>
+                <Signal>arb_adr[1]</Signal>
+                <Signal>arb_adr[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="bram_dat_r[31:0]">
+                <Signal>bram_dat_r[31]</Signal>
+                <Signal>bram_dat_r[30]</Signal>
+                <Signal>bram_dat_r[29]</Signal>
+                <Signal>bram_dat_r[28]</Signal>
+                <Signal>bram_dat_r[27]</Signal>
+                <Signal>bram_dat_r[26]</Signal>
+                <Signal>bram_dat_r[25]</Signal>
+                <Signal>bram_dat_r[24]</Signal>
+                <Signal>bram_dat_r[23]</Signal>
+                <Signal>bram_dat_r[22]</Signal>
+                <Signal>bram_dat_r[21]</Signal>
+                <Signal>bram_dat_r[20]</Signal>
+                <Signal>bram_dat_r[19]</Signal>
+                <Signal>bram_dat_r[18]</Signal>
+                <Signal>bram_dat_r[17]</Signal>
+                <Signal>bram_dat_r[16]</Signal>
+                <Signal>bram_dat_r[15]</Signal>
+                <Signal>bram_dat_r[14]</Signal>
+                <Signal>bram_dat_r[13]</Signal>
+                <Signal>bram_dat_r[12]</Signal>
+                <Signal>bram_dat_r[11]</Signal>
+                <Signal>bram_dat_r[10]</Signal>
+                <Signal>bram_dat_r[9]</Signal>
+                <Signal>bram_dat_r[8]</Signal>
+                <Signal>bram_dat_r[7]</Signal>
+                <Signal>bram_dat_r[6]</Signal>
+                <Signal>bram_dat_r[5]</Signal>
+                <Signal>bram_dat_r[4]</Signal>
+                <Signal>bram_dat_r[3]</Signal>
+                <Signal>bram_dat_r[2]</Signal>
+                <Signal>bram_dat_r[1]</Signal>
+                <Signal>bram_dat_r[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="arb_dat_w[31:0]">
+                <Signal>arb_dat_w[31]</Signal>
+                <Signal>arb_dat_w[30]</Signal>
+                <Signal>arb_dat_w[29]</Signal>
+                <Signal>arb_dat_w[28]</Signal>
+                <Signal>arb_dat_w[27]</Signal>
+                <Signal>arb_dat_w[26]</Signal>
+                <Signal>arb_dat_w[25]</Signal>
+                <Signal>arb_dat_w[24]</Signal>
+                <Signal>arb_dat_w[23]</Signal>
+                <Signal>arb_dat_w[22]</Signal>
+                <Signal>arb_dat_w[21]</Signal>
+                <Signal>arb_dat_w[20]</Signal>
+                <Signal>arb_dat_w[19]</Signal>
+                <Signal>arb_dat_w[18]</Signal>
+                <Signal>arb_dat_w[17]</Signal>
+                <Signal>arb_dat_w[16]</Signal>
+                <Signal>arb_dat_w[15]</Signal>
+                <Signal>arb_dat_w[14]</Signal>
+                <Signal>arb_dat_w[13]</Signal>
+                <Signal>arb_dat_w[12]</Signal>
+                <Signal>arb_dat_w[11]</Signal>
+                <Signal>arb_dat_w[10]</Signal>
+                <Signal>arb_dat_w[9]</Signal>
+                <Signal>arb_dat_w[8]</Signal>
+                <Signal>arb_dat_w[7]</Signal>
+                <Signal>arb_dat_w[6]</Signal>
+                <Signal>arb_dat_w[5]</Signal>
+                <Signal>arb_dat_w[4]</Signal>
+                <Signal>arb_dat_w[3]</Signal>
+                <Signal>arb_dat_w[2]</Signal>
+                <Signal>arb_dat_w[1]</Signal>
+                <Signal>arb_dat_w[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">arb_we</Signal>
+            <Signal capture_enable="true">led_out</Signal>
+            <Signal capture_enable="true">led_reg</Signal>
+            <Bus capture_enable="true" name="c0_d_cmd_adr[31:0]">
+                <Signal>c0_d_cmd_adr[31]</Signal>
+                <Signal>c0_d_cmd_adr[30]</Signal>
+                <Signal>c0_d_cmd_adr[29]</Signal>
+                <Signal>c0_d_cmd_adr[28]</Signal>
+                <Signal>c0_d_cmd_adr[27]</Signal>
+                <Signal>c0_d_cmd_adr[26]</Signal>
+                <Signal>c0_d_cmd_adr[25]</Signal>
+                <Signal>c0_d_cmd_adr[24]</Signal>
+                <Signal>c0_d_cmd_adr[23]</Signal>
+                <Signal>c0_d_cmd_adr[22]</Signal>
+                <Signal>c0_d_cmd_adr[21]</Signal>
+                <Signal>c0_d_cmd_adr[20]</Signal>
+                <Signal>c0_d_cmd_adr[19]</Signal>
+                <Signal>c0_d_cmd_adr[18]</Signal>
+                <Signal>c0_d_cmd_adr[17]</Signal>
+                <Signal>c0_d_cmd_adr[16]</Signal>
+                <Signal>c0_d_cmd_adr[15]</Signal>
+                <Signal>c0_d_cmd_adr[14]</Signal>
+                <Signal>c0_d_cmd_adr[13]</Signal>
+                <Signal>c0_d_cmd_adr[12]</Signal>
+                <Signal>c0_d_cmd_adr[11]</Signal>
+                <Signal>c0_d_cmd_adr[10]</Signal>
+                <Signal>c0_d_cmd_adr[9]</Signal>
+                <Signal>c0_d_cmd_adr[8]</Signal>
+                <Signal>c0_d_cmd_adr[7]</Signal>
+                <Signal>c0_d_cmd_adr[6]</Signal>
+                <Signal>c0_d_cmd_adr[5]</Signal>
+                <Signal>c0_d_cmd_adr[4]</Signal>
+                <Signal>c0_d_cmd_adr[3]</Signal>
+                <Signal>c0_d_cmd_adr[2]</Signal>
+                <Signal>c0_d_cmd_adr[1]</Signal>
+                <Signal>c0_d_cmd_adr[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="c0_d_cmd_dat_w[31:0]">
+                <Signal>c0_d_cmd_dat_w[31]</Signal>
+                <Signal>c0_d_cmd_dat_w[30]</Signal>
+                <Signal>c0_d_cmd_dat_w[29]</Signal>
+                <Signal>c0_d_cmd_dat_w[28]</Signal>
+                <Signal>c0_d_cmd_dat_w[27]</Signal>
+                <Signal>c0_d_cmd_dat_w[26]</Signal>
+                <Signal>c0_d_cmd_dat_w[25]</Signal>
+                <Signal>c0_d_cmd_dat_w[24]</Signal>
+                <Signal>c0_d_cmd_dat_w[23]</Signal>
+                <Signal>c0_d_cmd_dat_w[22]</Signal>
+                <Signal>c0_d_cmd_dat_w[21]</Signal>
+                <Signal>c0_d_cmd_dat_w[20]</Signal>
+                <Signal>c0_d_cmd_dat_w[19]</Signal>
+                <Signal>c0_d_cmd_dat_w[18]</Signal>
+                <Signal>c0_d_cmd_dat_w[17]</Signal>
+                <Signal>c0_d_cmd_dat_w[16]</Signal>
+                <Signal>c0_d_cmd_dat_w[15]</Signal>
+                <Signal>c0_d_cmd_dat_w[14]</Signal>
+                <Signal>c0_d_cmd_dat_w[13]</Signal>
+                <Signal>c0_d_cmd_dat_w[12]</Signal>
+                <Signal>c0_d_cmd_dat_w[11]</Signal>
+                <Signal>c0_d_cmd_dat_w[10]</Signal>
+                <Signal>c0_d_cmd_dat_w[9]</Signal>
+                <Signal>c0_d_cmd_dat_w[8]</Signal>
+                <Signal>c0_d_cmd_dat_w[7]</Signal>
+                <Signal>c0_d_cmd_dat_w[6]</Signal>
+                <Signal>c0_d_cmd_dat_w[5]</Signal>
+                <Signal>c0_d_cmd_dat_w[4]</Signal>
+                <Signal>c0_d_cmd_dat_w[3]</Signal>
+                <Signal>c0_d_cmd_dat_w[2]</Signal>
+                <Signal>c0_d_cmd_dat_w[1]</Signal>
+                <Signal>c0_d_cmd_dat_w[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">c0_d_cmd_valid</Signal>
+            <Signal capture_enable="true">c0_d_cmd_ready</Signal>
+            <Signal capture_enable="true">c0_d_rsp_valid</Signal>
+            <Signal capture_enable="true">c0_d_cmd_wr</Signal>
         </SignalList>
         <Triggers>
             <Trigger index="0">
                 <SignalList>
-                    <Bus restorename="m_cyc[3:0]">
-                        <Signal>m_cyc[3]</Signal>
-                        <Signal>m_cyc[2]</Signal>
-                        <Signal>m_cyc[1]</Signal>
-                        <Signal>m_cyc[0]</Signal>
+                    <Signal>rst</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1">
+                <SignalList>
+                    <Signal>c0_d_cmd_wr</Signal>
+                    <Bus restorename="c0_d_cmd_adr[31:0]">
+                        <Signal>c0_d_cmd_adr[31]</Signal>
+                        <Signal>c0_d_cmd_adr[30]</Signal>
+                        <Signal>c0_d_cmd_adr[29]</Signal>
+                        <Signal>c0_d_cmd_adr[28]</Signal>
+                        <Signal>c0_d_cmd_adr[27]</Signal>
+                        <Signal>c0_d_cmd_adr[26]</Signal>
+                        <Signal>c0_d_cmd_adr[25]</Signal>
+                        <Signal>c0_d_cmd_adr[24]</Signal>
+                        <Signal>c0_d_cmd_adr[23]</Signal>
+                        <Signal>c0_d_cmd_adr[22]</Signal>
+                        <Signal>c0_d_cmd_adr[21]</Signal>
+                        <Signal>c0_d_cmd_adr[20]</Signal>
+                        <Signal>c0_d_cmd_adr[19]</Signal>
+                        <Signal>c0_d_cmd_adr[18]</Signal>
+                        <Signal>c0_d_cmd_adr[17]</Signal>
+                        <Signal>c0_d_cmd_adr[16]</Signal>
+                        <Signal>c0_d_cmd_adr[15]</Signal>
+                        <Signal>c0_d_cmd_adr[14]</Signal>
+                        <Signal>c0_d_cmd_adr[13]</Signal>
+                        <Signal>c0_d_cmd_adr[12]</Signal>
+                        <Signal>c0_d_cmd_adr[11]</Signal>
+                        <Signal>c0_d_cmd_adr[10]</Signal>
+                        <Signal>c0_d_cmd_adr[9]</Signal>
+                        <Signal>c0_d_cmd_adr[8]</Signal>
+                        <Signal>c0_d_cmd_adr[7]</Signal>
+                        <Signal>c0_d_cmd_adr[6]</Signal>
+                        <Signal>c0_d_cmd_adr[5]</Signal>
+                        <Signal>c0_d_cmd_adr[4]</Signal>
+                        <Signal>c0_d_cmd_adr[3]</Signal>
+                        <Signal>c0_d_cmd_adr[2]</Signal>
+                        <Signal>c0_d_cmd_adr[1]</Signal>
+                        <Signal>c0_d_cmd_adr[0]</Signal>
                     </Bus>
                 </SignalList>
             </Trigger>
-            <Trigger index="1"/>
-            <Trigger index="2"/>
+            <Trigger index="2">
+                <SignalList>
+                    <Signal>led_reg</Signal>
+                </SignalList>
+            </Trigger>
             <Trigger index="3"/>
             <Trigger index="4"/>
             <Trigger index="5"/>
@@ -44,10 +258,10 @@
             <Trigger index="15"/>
         </Triggers>
         <MatchUnits>
-            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="1" value0="0000" value1="0000" trigger="0"/>
-            <MatchUnit index="1" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
-            <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
-            <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="0" value1="0" trigger="0"/>
+            <MatchUnit index="1" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="111110000000000000000000000000000" value1="000000000000000000000000000000000" trigger="1"/>
+            <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="1" value1="0" trigger="2"/>
+            <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="1" value1="0" trigger="3"/>
             <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
             <MatchUnit index="5" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
             <MatchUnit index="6" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
@@ -65,5 +279,5 @@
             <Expression>M0</Expression>
         </Expressions>
     </AoCore>
-    <GAO_ID>1011101000100100</GAO_ID>
+    <GAO_ID>1110101101111000</GAO_ID>
 </GAO_CONFIG>

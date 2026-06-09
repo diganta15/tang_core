@@ -6,7 +6,7 @@
  "Clock_Route_Order" : 0,
  "Convert_SDP32_36_to_SDP16_18" : true,
  "Correct_Hold_Violation" : true,
- "DONE" : false,
+ "DONE" : true,
  "DOWNLOAD_SPEED" : "default",
  "Disable_Insert_Pad" : false,
  "ENABLE_CTP" : false,

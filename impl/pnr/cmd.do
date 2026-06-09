@@ -3,7 +3,7 @@
 -pn GW5A-LV25MG121NC1/I0
 -cst C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\src\tang_core.cst
 -cfg C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\Documents\tang_core\impl\pnr\device.cfg
--gao_crc 1011101000100100
+-gao_crc 1110101101111000
 -bit
 -tr
 -ph

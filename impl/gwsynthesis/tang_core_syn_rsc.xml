@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Module name="top" Register="2" Lut="85" T_Register="1887(2)" T_Alu="477(0)" T_Lut="4077(85)" T_Bsram="37(0)">
- <SubModule name="core0" Register="628" Alu="166" Lut="1550" Bsram="2" T_Register="763(628)" T_Alu="232(166)" T_Lut="1712(1550)" T_Bsram="10(2)">
-  <SubModule name="IBusCachedPlugin_cache" Register="74" Alu="27" Lut="48" Bsram="3" T_Register="74(74)" T_Alu="27(27)" T_Lut="48(48)" T_Bsram="3(3)"/>
-  <SubModule name="dataCache_1" Register="61" Alu="39" Lut="114" Bsram="5" T_Register="61(61)" T_Alu="39(39)" T_Lut="114(114)" T_Bsram="5(5)"/>
+<Module name="top" Register="2" Lut="18" T_Register="2074(2)" T_Alu="254(0)" T_Lut="2910(18)" T_Bsram="46(0)" T_Ssram="4(0)">
+ <SubModule name="bridge_c0_i" Register="68" Lut="82" T_Register="68(68)" T_Lut="82(82)"/>
+ <SubModule name="bridge_c0_d" Register="106" Lut="89" T_Register="106(106)" T_Lut="89(89)"/>
+ <SubModule name="core0" Register="627" Alu="166" Lut="1457" Bsram="2" T_Register="762(627)" T_Alu="232(166)" T_Lut="1615(1457)" T_Bsram="10(2)">
+  <SubModule name="IBusCachedPlugin_cache" Register="74" Alu="27" Lut="47" Bsram="3" T_Register="74(74)" T_Alu="27(27)" T_Lut="47(47)" T_Bsram="3(3)"/>
+  <SubModule name="dataCache_1" Register="61" Alu="39" Lut="111" Bsram="5" T_Register="61(61)" T_Alu="39(39)" T_Lut="111(111)" T_Bsram="5(5)"/>
  </SubModule>
- <SubModule name="core1" Register="626" Alu="166" Lut="1545" Bsram="2" T_Register="761(626)" T_Alu="232(166)" T_Lut="1705(1545)" T_Bsram="10(2)">
-  <SubModule name="IBusCachedPlugin_cache" Register="74" Alu="27" Lut="48" Bsram="3" T_Register="74(74)" T_Alu="27(27)" T_Lut="48(48)" T_Bsram="3(3)"/>
-  <SubModule name="dataCache_1" Register="61" Alu="39" Lut="112" Bsram="5" T_Register="61(61)" T_Alu="39(39)" T_Lut="112(112)" T_Bsram="5(5)"/>
+ <SubModule name="arbiter" Register="3" Lut="137" T_Register="3(3)" T_Lut="137(137)"/>
+ <SubModule name="uart_module" Register="168" Lut="335" T_Register="192(168)" T_Alu="8(0)" T_Lut="366(335)" T_Ssram="4(0)">
+  <SubModule name="tx_fifo" Register="24" Alu="8" Lut="31" Ssram="4" T_Register="24(24)" T_Alu="8(8)" T_Lut="31(31)" T_Ssram="4(4)"/>
  </SubModule>
- <SubModule name="arbiter" Register="3" Lut="105" T_Register="3(3)" T_Lut="105(105)"/>
- <SubModule name="main_memory" Register="68" Lut="68" Bsram="16" T_Register="68(68)" T_Lut="68(68)" T_Bsram="16(16)"/>
- <SubModule name="gw_gao_inst_0" Register="290" Alu="13" Lut="402" Bsram="1" T_Register="290(290)" T_Alu="13(13)" T_Lut="402(402)" T_Bsram="1(1)"/>
+ <SubModule name="main_memory" Register="1" Lut="1" Bsram="16" T_Register="1(1)" T_Lut="1(1)" T_Bsram="16(16)"/>
+ <SubModule name="gw_gao_inst_0" Register="940" Alu="14" Lut="602" Bsram="20" T_Register="940(940)" T_Alu="14(14)" T_Lut="602(602)" T_Bsram="20(20)"/>
 </Module>

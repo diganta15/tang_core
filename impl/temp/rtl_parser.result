@@ -9,7 +9,39 @@
   "SubInsts" : [
    {
     "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
-    "InstLine" : 34,
+    "InstLine" : 51,
+    "InstName" : "bridge_c0_i",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "ModuleLine" : 225,
+    "ModuleName" : "simplebus_to_wb"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 52,
+    "InstName" : "bridge_c0_d",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "ModuleLine" : 225,
+    "ModuleName" : "simplebus_to_wb"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 53,
+    "InstName" : "bridge_c1_i",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "ModuleLine" : 225,
+    "ModuleName" : "simplebus_to_wb"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 54,
+    "InstName" : "bridge_c1_d",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "ModuleLine" : 225,
+    "ModuleName" : "simplebus_to_wb"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 59,
     "InstName" : "core0",
     "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
     "ModuleLine" : 7,
@@ -35,7 +67,7 @@
    },
    {
     "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
-    "InstLine" : 72,
+    "InstLine" : 92,
     "InstName" : "core1",
     "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/VexRiscv.v",
     "ModuleLine" : 7,
@@ -61,7 +93,7 @@
    },
    {
     "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
-    "InstLine" : 113,
+    "InstLine" : 128,
     "InstName" : "arbiter",
     "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_arbiter_4to1.sv",
     "ModuleLine" : 1,
@@ -69,7 +101,25 @@
    },
    {
     "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
-    "InstLine" : 168,
+    "InstLine" : 183,
+    "InstName" : "uart_module",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_uart.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "wb_uart",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_uart.sv",
+      "InstLine" : 32,
+      "InstName" : "tx_fifo",
+      "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/fifo_32.sv",
+      "ModuleLine" : 1,
+      "ModuleName" : "fifo_32"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
+    "InstLine" : 202,
     "InstName" : "main_memory",
     "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_bram_32k.sv",
     "ModuleLine" : 1,

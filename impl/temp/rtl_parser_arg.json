@@ -6,6 +6,10 @@
    "Type" : "verilog"
   },
   {
+   "Path" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/fifo_32.sv",
+   "Type" : "verilog"
+  },
+  {
    "Path" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/top.sv",
    "Type" : "verilog"
   },
@@ -15,6 +19,10 @@
   },
   {
    "Path" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_bram_32k.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/tang_core/src/wb_uart.sv",
    "Type" : "verilog"
   }
  ],
